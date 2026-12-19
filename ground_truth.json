@@ -1,0 +1,793 @@
+[
+  {
+    "file": "doc_000.png",
+    "kind": "receipt",
+    "expected_status": "posted",
+    "expected_reason": "",
+    "vendor": "Giza Electronics",
+    "date": "2026-08-28",
+    "total": 108.47,
+    "items": [
+      {
+        "description": "Envelopes pack",
+        "amount": 54.6
+      },
+      {
+        "description": "Whiteboard markers",
+        "amount": 53.87
+      }
+    ]
+  },
+  {
+    "file": "doc_001.png",
+    "kind": "invoice",
+    "expected_status": "posted",
+    "expected_reason": "",
+    "vendor": "Delta Hardware Co",
+    "date": "2026-11-27",
+    "total": 265.43,
+    "items": [
+      {
+        "description": "A4 paper ream",
+        "amount": 138.66
+      },
+      {
+        "description": "Whiteboard markers",
+        "amount": 94.17
+      }
+    ]
+  },
+  {
+    "file": "doc_002.png",
+    "kind": "bad_total",
+    "expected_status": "queued",
+    "expected_reason": "total_reconciles",
+    "vendor": "Nile Office Supplies",
+    "date": "2026-12-08",
+    "total": 1297.02,
+    "items": [
+      {
+        "description": "Stapler heavy duty",
+        "amount": 137.96
+      },
+      {
+        "description": "Toner cartridge",
+        "amount": 855.74
+      }
+    ]
+  },
+  {
+    "file": "doc_003.png",
+    "kind": "receipt",
+    "expected_status": "posted",
+    "expected_reason": "",
+    "vendor": "Nour Stationery",
+    "date": "2026-12-05",
+    "total": 275.43,
+    "items": [
+      {
+        "description": "Whiteboard markers",
+        "amount": 95.88
+      },
+      {
+        "description": "Stapler heavy duty",
+        "amount": 179.55
+      }
+    ]
+  },
+  {
+    "file": "doc_004.png",
+    "kind": "receipt",
+    "expected_status": "posted",
+    "expected_reason": "",
+    "vendor": "Nile Office Supplies",
+    "date": "2026-12-07",
+    "total": 1146.52,
+    "items": [
+      {
+        "description": "Toner cartridge",
+        "amount": 894.09
+      },
+      {
+        "description": "Stapler heavy duty",
+        "amount": 115.58
+      },
+      {
+        "description": "A4 paper ream",
+        "amount": 136.85
+      }
+    ]
+  },
+  {
+    "file": "doc_005.png",
+    "kind": "receipt",
+    "expected_status": "posted",
+    "expected_reason": "",
+    "vendor": "Nour Stationery",
+    "date": "2026-10-26",
+    "total": 856.97,
+    "items": [
+      {
+        "description": "Toner cartridge",
+        "amount": 772.49
+      },
+      {
+        "description": "Whiteboard markers",
+        "amount": 84.48
+      }
+    ]
+  },
+  {
+    "file": "doc_006.png",
+    "kind": "other",
+    "expected_status": "queued",
+    "expected_reason": "required_fields",
+    "vendor": null,
+    "date": null,
+    "total": null,
+    "items": []
+  },
+  {
+    "file": "doc_007.png",
+    "kind": "receipt",
+    "expected_status": "posted",
+    "expected_reason": "",
+    "vendor": "Nour Stationery",
+    "date": "2026-10-05",
+    "total": 41.71,
+    "items": [
+      {
+        "description": "Envelopes pack",
+        "amount": 41.71
+      }
+    ]
+  },
+  {
+    "file": "doc_008.png",
+    "kind": "invoice",
+    "expected_status": "posted",
+    "expected_reason": "",
+    "vendor": "Zamalek Pharmacy",
+    "date": "2026-11-18",
+    "total": 601.13,
+    "items": [
+      {
+        "description": "Whiteboard markers",
+        "amount": 94.49
+      },
+      {
+        "description": "Coffee beans 1kg",
+        "amount": 432.82
+      }
+    ]
+  },
+  {
+    "file": "doc_009.png",
+    "kind": "no_total",
+    "expected_status": "queued",
+    "expected_reason": "required_fields",
+    "vendor": "Giza Electronics",
+    "date": "2026-09-24",
+    "total": 1247.75,
+    "items": [
+      {
+        "description": "Toner cartridge",
+        "amount": 667.26
+      },
+      {
+        "description": "A4 paper ream",
+        "amount": 65.72
+      },
+      {
+        "description": "Envelopes pack",
+        "amount": 45.48
+      },
+      {
+        "description": "Printer service",
+        "amount": 316.06
+      }
+    ]
+  },
+  {
+    "file": "doc_010.png",
+    "kind": "invoice",
+    "expected_status": "posted",
+    "expected_reason": "",
+    "vendor": "Giza Electronics",
+    "date": "2026-10-29",
+    "total": 993.61,
+    "items": [
+      {
+        "description": "Envelopes pack",
+        "amount": 40.77
+      },
+      {
+        "description": "Toner cartridge",
+        "amount": 741.76
+      },
+      {
+        "description": "Whiteboard markers",
+        "amount": 89.06
+      }
+    ]
+  },
+  {
+    "file": "doc_011.png",
+    "kind": "invoice",
+    "expected_status": "posted",
+    "expected_reason": "",
+    "vendor": "Cairo Print House",
+    "date": "2026-11-25",
+    "total": 739.37,
+    "items": [
+      {
+        "description": "Stapler heavy duty",
+        "amount": 138.37
+      },
+      {
+        "description": "Printer service",
+        "amount": 234.29
+      },
+      {
+        "description": "Envelopes pack",
+        "amount": 26.62
+      },
+      {
+        "description": "Coffee beans 1kg",
+        "amount": 249.29
+      }
+    ]
+  },
+  {
+    "file": "doc_012.png",
+    "kind": "receipt",
+    "expected_status": "posted",
+    "expected_reason": "",
+    "vendor": "Giza Electronics",
+    "date": "2026-10-14",
+    "total": 264.1,
+    "items": [
+      {
+        "description": "Ballpoint pen box",
+        "amount": 88.82
+      },
+      {
+        "description": "Printer service",
+        "amount": 175.28
+      }
+    ]
+  },
+  {
+    "file": "doc_013.png",
+    "kind": "invoice",
+    "expected_status": "posted",
+    "expected_reason": "",
+    "vendor": "Cairo Print House",
+    "date": "2026-09-11",
+    "total": 799.97,
+    "items": [
+      {
+        "description": "Toner cartridge",
+        "amount": 650.4
+      },
+      {
+        "description": "Ballpoint pen box",
+        "amount": 51.33
+      }
+    ]
+  },
+  {
+    "file": "doc_014.png",
+    "kind": "invoice",
+    "expected_status": "posted",
+    "expected_reason": "",
+    "vendor": "Cairo Print House",
+    "date": "2026-08-23",
+    "total": 691.34,
+    "items": [
+      {
+        "description": "Printer service",
+        "amount": 288.24
+      },
+      {
+        "description": "Envelopes pack",
+        "amount": 44.52
+      },
+      {
+        "description": "Coffee beans 1kg",
+        "amount": 273.68
+      }
+    ]
+  },
+  {
+    "file": "doc_015.png",
+    "kind": "invoice",
+    "expected_status": "posted",
+    "expected_reason": "",
+    "vendor": "Nile Office Supplies",
+    "date": "2026-12-13",
+    "total": 1043.99,
+    "items": [
+      {
+        "description": "Toner cartridge",
+        "amount": 598.59
+      },
+      {
+        "description": "Stapler heavy duty",
+        "amount": 179.93
+      },
+      {
+        "description": "A4 paper ream",
+        "amount": 70.64
+      },
+      {
+        "description": "Ballpoint pen box",
+        "amount": 66.62
+      }
+    ]
+  },
+  {
+    "file": "doc_016.png",
+    "kind": "invoice",
+    "expected_status": "posted",
+    "expected_reason": "",
+    "vendor": "Delta Hardware Co",
+    "date": "2026-10-31",
+    "total": 172.7,
+    "items": [
+      {
+        "description": "Envelopes pack",
+        "amount": 55.2
+      },
+      {
+        "description": "A4 paper ream",
+        "amount": 96.29
+      }
+    ]
+  },
+  {
+    "file": "doc_017.png",
+    "kind": "form",
+    "expected_status": "queued",
+    "expected_reason": "required_fields",
+    "vendor": "Zamalek Pharmacy",
+    "date": "2026-10-02",
+    "total": null,
+    "items": []
+  },
+  {
+    "file": "doc_018.png",
+    "kind": "no_total",
+    "expected_status": "queued",
+    "expected_reason": "required_fields",
+    "vendor": "Zamalek Pharmacy",
+    "date": "2026-09-13",
+    "total": 765.52,
+    "items": [
+      {
+        "description": "Coffee beans 1kg",
+        "amount": 379.43
+      },
+      {
+        "description": "Printer service",
+        "amount": 238.1
+      },
+      {
+        "description": "Envelopes pack",
+        "amount": 53.98
+      }
+    ]
+  },
+  {
+    "file": "doc_019.png",
+    "kind": "invoice",
+    "expected_status": "posted",
+    "expected_reason": "",
+    "vendor": "Nile Office Supplies",
+    "date": "2026-11-16",
+    "total": 1256.11,
+    "items": [
+      {
+        "description": "Toner cartridge",
+        "amount": 563.26
+      },
+      {
+        "description": "Stapler heavy duty",
+        "amount": 76.19
+      },
+      {
+        "description": "Whiteboard markers",
+        "amount": 59.65
+      },
+      {
+        "description": "Coffee beans 1kg",
+        "amount": 402.75
+      }
+    ]
+  },
+  {
+    "file": "doc_020.png",
+    "kind": "unknown_vendor",
+    "expected_status": "queued",
+    "expected_reason": "vendor_known",
+    "vendor": "Sunrise Trading LLC",
+    "date": "2026-08-23",
+    "total": 432.08,
+    "items": [
+      {
+        "description": "Printer service",
+        "amount": 283.18
+      },
+      {
+        "description": "Stapler heavy duty",
+        "amount": 95.84
+      }
+    ]
+  },
+  {
+    "file": "doc_021.png",
+    "kind": "invoice",
+    "expected_status": "posted",
+    "expected_reason": "",
+    "vendor": "Giza Electronics",
+    "date": "2026-08-20",
+    "total": 1663.93,
+    "items": [
+      {
+        "description": "Stapler heavy duty",
+        "amount": 127.13
+      },
+      {
+        "description": "Toner cartridge",
+        "amount": 888.77
+      },
+      {
+        "description": "Coffee beans 1kg",
+        "amount": 443.69
+      }
+    ]
+  },
+  {
+    "file": "doc_022.png",
+    "kind": "invoice",
+    "expected_status": "posted",
+    "expected_reason": "",
+    "vendor": "Zamalek Pharmacy",
+    "date": "2026-11-10",
+    "total": 589.43,
+    "items": [
+      {
+        "description": "Coffee beans 1kg",
+        "amount": 390.18
+      },
+      {
+        "description": "Stapler heavy duty",
+        "amount": 126.86
+      }
+    ]
+  },
+  {
+    "file": "doc_023.png",
+    "kind": "invoice",
+    "expected_status": "posted",
+    "expected_reason": "",
+    "vendor": "Nile Office Supplies",
+    "date": "2026-11-10",
+    "total": 899.51,
+    "items": [
+      {
+        "description": "A4 paper ream",
+        "amount": 107.79
+      },
+      {
+        "description": "Printer service",
+        "amount": 211.81
+      },
+      {
+        "description": "Coffee beans 1kg",
+        "amount": 429.96
+      },
+      {
+        "description": "Ballpoint pen box",
+        "amount": 39.48
+      }
+    ]
+  },
+  {
+    "file": "doc_024.png",
+    "kind": "invoice",
+    "expected_status": "posted",
+    "expected_reason": "",
+    "vendor": "Cairo Print House",
+    "date": "2026-09-05",
+    "total": 697.99,
+    "items": [
+      {
+        "description": "Toner cartridge",
+        "amount": 481.05
+      },
+      {
+        "description": "Stapler heavy duty",
+        "amount": 131.22
+      }
+    ]
+  },
+  {
+    "file": "doc_025.png",
+    "kind": "invoice",
+    "expected_status": "posted",
+    "expected_reason": "",
+    "vendor": "Zamalek Pharmacy",
+    "date": "2026-11-13",
+    "total": 583.46,
+    "items": [
+      {
+        "description": "A4 paper ream",
+        "amount": 100.41
+      },
+      {
+        "description": "Coffee beans 1kg",
+        "amount": 411.4
+      }
+    ]
+  },
+  {
+    "file": "doc_026.png",
+    "kind": "unknown_vendor",
+    "expected_status": "queued",
+    "expected_reason": "vendor_known",
+    "vendor": "Sunrise Trading LLC",
+    "date": "2026-09-28",
+    "total": 554.69,
+    "items": [
+      {
+        "description": "Coffee beans 1kg",
+        "amount": 430.06
+      },
+      {
+        "description": "Envelopes pack",
+        "amount": 56.51
+      }
+    ]
+  },
+  {
+    "file": "doc_027.png",
+    "kind": "receipt",
+    "expected_status": "posted",
+    "expected_reason": "",
+    "vendor": "Cairo Print House",
+    "date": "2026-09-26",
+    "total": 372.0,
+    "items": [
+      {
+        "description": "Coffee beans 1kg",
+        "amount": 372.0
+      }
+    ]
+  },
+  {
+    "file": "doc_028.png",
+    "kind": "receipt",
+    "expected_status": "posted",
+    "expected_reason": "",
+    "vendor": "Nour Stationery",
+    "date": "2026-11-19",
+    "total": 539.45,
+    "items": [
+      {
+        "description": "Toner cartridge",
+        "amount": 539.45
+      }
+    ]
+  },
+  {
+    "file": "doc_029.png",
+    "kind": "unknown_vendor",
+    "expected_status": "queued",
+    "expected_reason": "vendor_known",
+    "vendor": "Sunrise Trading LLC",
+    "date": "2026-11-12",
+    "total": 254.01,
+    "items": [
+      {
+        "description": "A4 paper ream",
+        "amount": 67.79
+      },
+      {
+        "description": "Ballpoint pen box",
+        "amount": 56.12
+      },
+      {
+        "description": "Whiteboard markers",
+        "amount": 65.91
+      },
+      {
+        "description": "Envelopes pack",
+        "amount": 33.0
+      }
+    ]
+  },
+  {
+    "file": "doc_030.png",
+    "kind": "other",
+    "expected_status": "queued",
+    "expected_reason": "required_fields",
+    "vendor": null,
+    "date": null,
+    "total": null,
+    "items": []
+  },
+  {
+    "file": "doc_031.png",
+    "kind": "no_total",
+    "expected_status": "queued",
+    "expected_reason": "required_fields",
+    "vendor": "Nour Stationery",
+    "date": "2026-10-10",
+    "total": 424.67,
+    "items": [
+      {
+        "description": "Envelopes pack",
+        "amount": 50.98
+      },
+      {
+        "description": "Stapler heavy duty",
+        "amount": 121.14
+      },
+      {
+        "description": "Whiteboard markers",
+        "amount": 73.06
+      },
+      {
+        "description": "A4 paper ream",
+        "amount": 127.34
+      }
+    ]
+  },
+  {
+    "file": "doc_032.png",
+    "kind": "invoice",
+    "expected_status": "posted",
+    "expected_reason": "",
+    "vendor": "Nour Stationery",
+    "date": "2026-10-28",
+    "total": 914.8,
+    "items": [
+      {
+        "description": "Stapler heavy duty",
+        "amount": 130.04
+      },
+      {
+        "description": "Ballpoint pen box",
+        "amount": 68.01
+      },
+      {
+        "description": "Toner cartridge",
+        "amount": 532.54
+      },
+      {
+        "description": "Whiteboard markers",
+        "amount": 71.87
+      }
+    ]
+  },
+  {
+    "file": "doc_033.png",
+    "kind": "receipt",
+    "expected_status": "posted",
+    "expected_reason": "",
+    "vendor": "Zamalek Pharmacy",
+    "date": "2026-10-07",
+    "total": 994.27,
+    "items": [
+      {
+        "description": "Toner cartridge",
+        "amount": 806.95
+      },
+      {
+        "description": "Stapler heavy duty",
+        "amount": 81.92
+      },
+      {
+        "description": "A4 paper ream",
+        "amount": 105.4
+      }
+    ]
+  },
+  {
+    "file": "doc_034.png",
+    "kind": "invoice",
+    "expected_status": "posted",
+    "expected_reason": "",
+    "vendor": "Zamalek Pharmacy",
+    "date": "2026-11-29",
+    "total": 583.51,
+    "items": [
+      {
+        "description": "Coffee beans 1kg",
+        "amount": 366.0
+      },
+      {
+        "description": "Envelopes pack",
+        "amount": 26.8
+      },
+      {
+        "description": "Stapler heavy duty",
+        "amount": 119.05
+      }
+    ]
+  },
+  {
+    "file": "doc_035.png",
+    "kind": "invoice",
+    "expected_status": "posted",
+    "expected_reason": "",
+    "vendor": "Cairo Print House",
+    "date": "2026-11-16",
+    "total": 151.3,
+    "items": [
+      {
+        "description": "Whiteboard markers",
+        "amount": 81.63
+      },
+      {
+        "description": "Ballpoint pen box",
+        "amount": 51.09
+      }
+    ]
+  },
+  {
+    "file": "doc_036.png",
+    "kind": "form",
+    "expected_status": "queued",
+    "expected_reason": "required_fields",
+    "vendor": "Nour Stationery",
+    "date": "2026-11-20",
+    "total": null,
+    "items": []
+  },
+  {
+    "file": "doc_037.png",
+    "kind": "receipt",
+    "expected_status": "posted",
+    "expected_reason": "",
+    "vendor": "Giza Electronics",
+    "date": "2026-09-28",
+    "total": 165.7,
+    "items": [
+      {
+        "description": "Stapler heavy duty",
+        "amount": 165.7
+      }
+    ]
+  },
+  {
+    "file": "doc_038.png",
+    "kind": "form",
+    "expected_status": "queued",
+    "expected_reason": "required_fields",
+    "vendor": "Cairo Print House",
+    "date": "2026-11-16",
+    "total": null,
+    "items": []
+  },
+  {
+    "file": "doc_039.png",
+    "kind": "invoice",
+    "expected_status": "posted",
+    "expected_reason": "",
+    "vendor": "Delta Hardware Co",
+    "date": "2026-08-23",
+    "total": 721.44,
+    "items": [
+      {
+        "description": "Stapler heavy duty",
+        "amount": 179.83
+      },
+      {
+        "description": "Coffee beans 1kg",
+        "amount": 453.01
+      }
+    ]
+  }
+]

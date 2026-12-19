@@ -1,0 +1,6 @@
+pillow>=10.0
+pytesseract>=0.3.10
+# Tesseract itself must be installed on the machine, not through pip.
+
+# Tests
+pytest>=7.4
